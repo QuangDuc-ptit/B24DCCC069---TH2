@@ -36,6 +36,18 @@
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
 	},
+	{
+		path: '/question-bank',
+		name: 'QuestionBank',
+		component: './QuestionBank',
+		icon: 'ReadOutlined',
+	},
+	{
+		path: '/oan-tu-ti',
+		name: 'OanTuTti',
+		component: './OanTuTti',
+		icon: 'PlayCircleOutlined',
+	},
 
 	// DANH MUC HE THONG
 	// {

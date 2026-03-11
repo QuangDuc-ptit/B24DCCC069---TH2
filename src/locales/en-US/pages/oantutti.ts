@@ -1,0 +1,17 @@
+export default {
+	'oantutti.title': 'Rock Paper Scissors',
+	'oantutti.round': 'Round',
+	'oantutti.playerChoice': 'Your Choice',
+	'oantutti.computerChoice': 'Computer Choice',
+	'oantutti.result': 'Result',
+	'oantutti.timestamp': 'Time',
+	'oantutti.scissors': 'Scissors',
+	'oantutti.rock': 'Rock',
+	'oantutti.paper': 'Paper',
+	'oantutti.totalWins': 'Total Wins',
+	'oantutti.totalLosses': 'Total Losses',
+	'oantutti.totalDraws': 'Total Draws',
+	'oantutti.totalGames': 'Total Games',
+	'oantutti.reset': 'Reset',
+	'oantutti.history': 'Game History',
+};

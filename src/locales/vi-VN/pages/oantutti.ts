@@ -1,0 +1,17 @@
+export default {
+	'oantutti.title': 'Oẳn Tù Tì',
+	'oantutti.round': 'Ván',
+	'oantutti.playerChoice': 'Lựa chọn của bạn',
+	'oantutti.computerChoice': 'Lựa chọn của máy',
+	'oantutti.result': 'Kết quả',
+	'oantutti.timestamp': 'Thời gian',
+	'oantutti.scissors': 'Kéo',
+	'oantutti.rock': 'Búa',
+	'oantutti.paper': 'Bao',
+	'oantutti.totalWins': 'Tổng thắng',
+	'oantutti.totalLosses': 'Tổng thua',
+	'oantutti.totalDraws': 'Tổng hòa',
+	'oantutti.totalGames': 'Tổng ván',
+	'oantutti.reset': 'Đặt lại',
+	'oantutti.history': 'Lịch sử ván đấu',
+};

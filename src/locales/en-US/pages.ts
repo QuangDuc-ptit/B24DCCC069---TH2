@@ -1,4 +1,9 @@
+import oantutti from './pages/oantutti';
+import questionbank from './pages/questionbank';
+
 export default {
+  ...oantutti,
+  ...questionbank,
   'pages.layouts.userLayout.title':
     'Ant Design is the most influential web design specification in Xihu district',
   'pages.login.accountLogin.tab': 'Account Login',
